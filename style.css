@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    border: 3px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+
+/* Header */
+.header {
+    border: 2px solid #00bcd4;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Content */
+.content-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    width: 30%;
+    height: 150px;
+    border: 2px solid #cddc39;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
